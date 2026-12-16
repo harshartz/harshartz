@@ -27,6 +27,14 @@ I focus on making systems stable, scalable, and recoverable.
 
 ---
 
+# Impact at a Glance
+
+| 🟢 Uptime | ⚡ API Throughput | 🐳 Image Size | 🚨 Incident Restore | 💾 DR |
+| :---: | :---: | :---: | :---: | :---: |
+| **99%+** on production ECS clusters | **3×** with Laravel Octane (Swoole) | **−40%** via multi-stage builds | **< 30 min** average | Validated bare metal restores for Windows & Ubuntu |
+
+---
+
 # Core Expertise
 
 ### ☁️ Cloud (AWS)
@@ -90,7 +98,7 @@ PHP/Laravel (Octane, Swoole) · MySQL (backup, restore validation, performance t
 
 # Other Projects
 
-🔹 HatchSSH: desktop SSH client with split panes, SFTP, and encrypted credential storage  
+🔹 **HatchSSH**: cross-platform desktop SSH client (Tauri 2 · Rust · React · xterm.js) with split panes, SFTP, and encrypted credential storage. Ships installers for Linux (.deb/.rpm/AppImage), macOS, and Windows  
 https://github.com/harshartz/hatchssh
 
 🔹 Jenkins CI/CD with Docker  
